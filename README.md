@@ -20,6 +20,8 @@ significant). Three open-weights judges from other model families, see [EVALS.md
 | **Evaluation set** (every question, answer and judge verdict behind the numbers) | [HumanjavaEnterprises/cooking-assistant-eval](https://huggingface.co/datasets/HumanjavaEnterprises/cooking-assistant-eval), config `glm-4-9b-v1` |
 | **Results** | [EVALS.md](EVALS.md) |
 | **The same recipe on Qwen3-8B** | [qwen3-8b-cooking-assistant](https://github.com/HumanjavaEnterprises/qwen3-8b-cooking-assistant) |
+| **Family v2, on EuroLLM-9B** (added 2026-11-26) | [guide](https://github.com/HumanjavaEnterprises/qwen3-8b-cooking-assistant/tree/main/eurollm-9b) · [HF](https://huggingface.co/HumanjavaEnterprises/EuroLLM-9B-Cooking-Assistant) · `ollama run vveerrgg/eurollm-9b-cooking-assistant` |
+| **Family v2, on Olmo-3-7B** (added 2026-11-26) | [guide](https://github.com/HumanjavaEnterprises/qwen3-8b-cooking-assistant/tree/main/olmo-3-7b) · [HF](https://huggingface.co/HumanjavaEnterprises/Olmo-3-7B-Cooking-Assistant) · `ollama run vveerrgg/olmo-3-7b-cooking-assistant` |
 | **Help refine it** | [Label five answers](https://label-test.humanjava.com/?s=cook4&k=cook-9ac741a1e387&src=github-guide-glm): blind, no account, a few minutes |
 
 ## Quick start
