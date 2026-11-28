@@ -1,5 +1,10 @@
 # GLM-4-9B Cooking Assistant
 
+> **Moved (2026-11-28): v2 and every later version live in the family repo,
+> [qwen3-8b-cooking-assistant/glm-4-9b](https://github.com/HumanjavaEnterprises/qwen3-8b-cooking-assistant/tree/main/glm-4-9b).**
+> This repo keeps the v1 guide below, unchanged. `ollama run vveerrgg/glm-4-9b-cooking-assistant` now gives v2;
+> v1 stays at `:v1`, and at the `v1` tag of the Hugging Face repos.
+
 A multilingual cooking assistant you can run on your own machine, down to a 4 GB GPU.
 Fine-tuned from GLM-4-9B-0414 on public-domain and openly licensed cookbooks.
 
